@@ -240,10 +240,3 @@ Systems* on December 12, 2026; no status update has been received yet.
 No complete citation is available yet because the publication year, volume,
 pages, and DOI are not available. Add the final citation here when those details
 are confirmed.
-
-## License
-
-This repository currently has no `LICENSE` file. Until the authors select and
-add a license, the code is not explicitly licensed for reuse, modification, or
-redistribution. Add a license only after confirming that all authors agree on
-the terms.
